@@ -9,3 +9,4 @@ LLM Open Source Pre Populated Models:
 
 # Documents To Read
 * [Microsoft / Facebook LLama2](https://about.fb.com/news/2023/07/llama-2/)
+* [LLama2 Product Page From Meta](https://ai.meta.com/llama/)
