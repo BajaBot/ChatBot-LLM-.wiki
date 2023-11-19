@@ -7,3 +7,5 @@ Requests: Ability for the LLM to be integrated with transactional data like even
 LLM Open Source Pre Populated Models:
 * Meta LLAMA 2
 
+# Documents To Read
+* [Microsoft / Facebook LLama2](https://about.fb.com/news/2023/07/llama-2/)
